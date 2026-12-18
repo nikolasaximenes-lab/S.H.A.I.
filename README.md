@@ -1,87 +1,108 @@
-# S.H.A.I.
 # S.H.A.I — Sistema de Inteligência Artificial Avançada
 
 <p align="center">
-  <strong>Beyond Voice Assistants. Beyond Automation.</strong>
+  <img src="https://img.shields.io/badge/S.H.A.I-Advanced%20Artificial%20Intelligence-D4AF37?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/License-Apache%202.0-D4AF37?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge" />
 </p>
 
 <p align="center">
-  Um assistente pessoal inteligente que integra conversação, memória, percepção e automação em um único ambiente.
+  <strong>Beyond Voice Assistants. Beyond Automation.</strong><br>
+  Uma inteligência. Múltiplas capacidades. Um único ambiente.
 </p>
 
 ---
 
-## Sobre o projeto
+## 🤖 Sobre o projeto
 
-O **S.H.A.I (Sistema de Inteligência Artificial Avançada)** é um assistente pessoal desenvolvido principalmente em Python, com o propósito de transformar a interação entre pessoas e computadores.
+O **S.H.A.I (Sistema de Inteligência Artificial Avançada)** é um assistente pessoal inteligente desenvolvido para integrar diferentes tecnologias de inteligência artificial em um único ambiente.
 
-Mais do que um chatbot convencional, o projeto busca integrar diferentes tecnologias de inteligência artificial em uma plataforma modular, capaz de compreender solicitações, utilizar ferramentas, auxiliar em tarefas e interagir com o ambiente computacional.
+Mais do que um chatbot, o S.H.A.I busca combinar comunicação natural, memória persistente, percepção visual, agentes autônomos e automação computacional, proporcionando uma experiência avançada de interação entre humanos e computadores.
 
-## Funcionalidades
+Seu objetivo é evoluir para uma plataforma capaz de compreender contextos, auxiliar em decisões, executar tarefas e integrar diferentes sistemas.
 
-- **Inteligência artificial:** integração com diferentes provedores e modelos.
-- **Interação por voz:** reconhecimento de fala e síntese de voz.
-- **Memória persistente:** armazenamento e recuperação de informações contextuais.
-- **Agentes inteligentes:** planejamento e execução de tarefas por meio de ferramentas.
-- **Percepção visual:** análise de imagens e conteúdo exibido na tela.
-- **Automação:** interação com aplicativos e recursos do sistema operacional.
-- **Pesquisa:** acesso a informações e recursos da internet.
-- **Interface gráfica:** ambiente interativo com avatar e indicadores de sistema.
-- **Conectividade remota:** recursos de comunicação e gerenciamento de dispositivos.
+## ⚡ Principais funcionalidades
 
-## Tecnologias
+| Funcionalidade | Descrição |
+| --- | --- |
+| 🧠 Inteligência artificial | Integração com múltiplos modelos e provedores. |
+| 🎙️ Interação por voz | Reconhecimento de fala e síntese de voz. |
+| 💾 Memória persistente | Armazenamento e recuperação de contexto. |
+| 👁️ Percepção visual | Análise de imagens e conteúdo da tela. |
+| ⚙️ Automação | Interação com aplicativos e sistema operacional. |
+| 🤖 Agentes autônomos | Planejamento e execução de tarefas. |
+| 🌐 Pesquisa inteligente | Busca e análise de informações. |
+| 📊 Monitoramento | Informações de desempenho do computador. |
+| 📱 Conectividade | Integração e gerenciamento remoto. |
 
-| Tecnologia | Aplicação |
-|---|---|
-| Python | Linguagem principal |
-| PyQt6 | Interface gráfica |
-| OpenAI | Modelos de inteligência artificial |
-| Google Gemini | Inteligência artificial |
-| Ollama | Modelos locais |
-| Whisper | Reconhecimento de fala |
-| ElevenLabs | Síntese de voz |
+## 🛠️ Tecnologias
 
-*As integrações disponíveis dependem da configuração e dos componentes instalados.*
+**Linguagem e interface**
 
-## Arquitetura
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white)
 
-O S.H.A.I utiliza uma estrutura modular, organizada para facilitar manutenção, expansão e integração de novas funcionalidades.
+**Inteligência artificial**
 
-- `core/` — Núcleo principal.
-- `agents/` — Agentes inteligentes.
-- `actions/` — Ferramentas e ações.
-- `providers/` — Integrações com modelos de IA.
-- `memory/` — Gerenciamento de memória.
-- `gui/` — Interface gráfica.
-- `plugins/` — Extensões.
-- `dashboard/` — Painel de gerenciamento.
-- `tests/` — Testes automatizados.
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square)
 
-## Segurança
+**Voz e processamento**
 
-O projeto contempla mecanismos de proteção, gerenciamento de credenciais, autenticação e controle de operações sensíveis.
+![Whisper](https://img.shields.io/badge/Whisper-74AA9C?style=flat-square)
+![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=flat-square)
 
-**Nunca compartilhe chaves de API, senhas ou credenciais no repositório.**
+## 🏗️ Arquitetura
 
-## Objetivos futuros
+O projeto utiliza uma arquitetura modular para facilitar a manutenção, expansão e integração de novos recursos.
 
-O S.H.A.I busca evoluir continuamente, ampliando sua capacidade de integração com softwares, dispositivos físicos, sistemas embarcados e tecnologias de automação.
+| Diretório | Responsabilidade |
+| --- | --- |
+| `core/` | Núcleo principal do sistema |
+| `agents/` | Agentes inteligentes |
+| `actions/` | Ferramentas e ações |
+| `providers/` | Provedores de IA |
+| `memory/` | Sistema de memória |
+| `gui/` | Interface gráfica |
+| `plugins/` | Extensões |
+| `dashboard/` | Painel remoto |
+| `tests/` | Testes |
 
-## Licença
+## 🔐 Segurança
 
-Este projeto está licenciado sob a **Apache License 2.0**.
+O S.H.A.I contempla mecanismos de segurança e controle, incluindo gerenciamento de credenciais, autenticação, permissões e confirmação de operações sensíveis.
 
-Consulte o arquivo [LICENSE](LICENSE) para conhecer os termos completos.
+**A segurança e a privacidade são princípios fundamentais para sua evolução.**
 
-## Autor
+## 🚀 Visão de futuro
+
+O objetivo é expandir o S.H.A.I para além da assistência digital convencional, explorando novas possibilidades de integração com:
+
+- Sistemas operacionais e softwares.
+- Dispositivos físicos e hardware.
+- Sistemas embarcados.
+- Robótica e automação.
+- Modelos locais de inteligência artificial.
+- Ambientes inteligentes e conectados.
+
+## 📜 Licença
+
+Distribuído sob a **Apache License 2.0**.
+
+Consulte o arquivo [LICENSE](LICENSE) para obter os termos completos.
+
+## 👨‍💻 Autor
 
 **Nikolas Ximenes**
 
-Desenvolvedor e idealizador do S.H.A.I.
+Criador e desenvolvedor do S.H.A.I.
 
 ---
 
 <p align="center">
   <strong>S.H.A.I</strong><br>
-  Uma inteligência. Múltiplas capacidades. Um único ambiente.
+  <i>Beyond Voice Assistants. Beyond Automation.</i>
 </p>
